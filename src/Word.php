@@ -166,24 +166,14 @@ class Word
   protected function wordTransform(): string
   {
     $word = $this->word;
-    $startLetter = substr($word,0,1);
-    $louchebemPrefix = ctype_upper($startLetter) ? "L" : "l";
-
-    $word = strtolower($word);
-    $startLetter = strtolower($startLetter);
-    if (in_array($startLetter, $this->voyelle)) {
-      return "{$louchebemPrefix}{$word}";
+    $lettersArray = mb_str_split($word, 1, "UTF-8");
+    $wordTransform = "";
+    $spaceletter = " ";
+    $spaceword = "/";
+    foreach ($lettersArray as $letter)
+    {
+      $wordTransform .= $this->morsealphabet[$letter] . $spaceletter;
     }
-    $letters = mb_str_split(substr($word, 1), 1, "UTF-8");
-    foreach ($letters as $letter) {
-      if (!in_array($letter, $this->voyelle)) {
-        $startLetter .= $letter;
-      } else {
-        break;
-      }
-    }
-    $afterStartLetter = substr($word, strlen($startLetter));
-    return "{$louchebemPrefix}{$afterStartLetter}{$startLetter}";
-
+    return $wordTransform . $spaceword;
   }
 }

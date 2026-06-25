@@ -46,6 +46,7 @@ class Morse
       {
         $wordsSends = $this->request->getValueByFieldname("word");
         preg_match_all("/[\p{L}'']+/u", $wordsSends, $words);
+        dump($words);
         foreach ($words[0] as $word)
         {
           $this->addWord($word);

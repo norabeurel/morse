@@ -22,7 +22,7 @@ body {
 }
 
 .header {
-  background-color: #45ac89;
+  background-color: rgb(255 63 165 / 0.42);
   height: 125px;
   display: flex;
   align-items: center;
@@ -35,7 +35,7 @@ body {
   text-align: center;
   font-family: "Chango", sans-serif;
   font-size: 45px;
-  text-shadow: 5px 5px 5px #227759;
+  text-shadow: 5px 5px 5px #FF3FA5FF;
   margin: 0;
 }
 .explanation-container {
@@ -43,10 +43,10 @@ body {
   flex-direction: column;
   align-items: normal;
   align-content: normal;
-  border: solid 4px #1b7157;
+  border: solid 4px #bd0a69;
   border-radius: 10px;
   padding: 40px;
-  background-color: rgb(219 255 243 / 0.78);
+  background-color: rgb(255 162 212 / 0.28);
 
 }
 
@@ -131,7 +131,7 @@ body {
   margin : 10px 0 2px 0;
   padding: 10px;
   border-radius: 10px;
-  box-shadow: 0 0 0 1px #1b7157;
+  box-shadow: 0 0 0 1px #000000;
   border: none;
   resize: vertical;
   transition-property: box-shadow;
@@ -139,28 +139,10 @@ body {
 }
 
 .textarea:hover {
-  box-shadow: 0 0 0 3px #45ac89;
+  box-shadow: 0 0 0 3px rgb(255 128 198 / 0.87);
 }
 
-.select {
-  width: 100%;
-  height: 50px;
-  margin : 10px 0 2px 0;
-  padding: 10px;
-  background-color: #ffffff;
-  border-radius: 10px;
-  box-shadow: 0 0 0 1px #1b7157;
-  border: none;
-  transition-property: box-shadow;
-  transition-duration: 400ms;
-}
-
-.select:hover {
-  box-shadow: 0 0 0 3px #45ac89;
-}
-
-.error .textarea,
-.error .select {
+.error .textarea {
   box-shadow: 0 0 0 1px #aa0000;
 }
 
@@ -175,10 +157,10 @@ body {
 .send-button {
   width: 150px;
   height: 35px;
-  background-color: #7ad8b8;
+  background-color: rgb(255 61 163 / 0.46);
   text-align: center;
   color: black;
-  border: solid 2px #1b7157;
+  border: solid 2px rgb(161 10 90 / 0.8);
   border-radius: 10px;
   cursor: pointer;
   margin-top: 20px;
@@ -193,7 +175,7 @@ body {
 }
 
 .send-button:hover {
-  background-color: #a5e6d0;
+  background-color: rgb(255 187 221 / 0.89);
 }
 
 .response-container {
@@ -204,7 +186,7 @@ body {
   justify-content: center;
   flex: 1;
   margin: 20px 0;
-  border: solid 3px #1b7157;
+  border: solid 3px #bd0a69;
   border-radius: 10px;
   padding: 40px;
   position:relative;
@@ -233,7 +215,7 @@ body {
 }
 
 .footer {
-  background-color: #45ac89;
+  background-color: rgb(255 63 165 / 0.42);
   width:100%;
   height: 125px;
   display: flex;
@@ -266,7 +248,7 @@ body {
   transition-duration: 800ms;
 }
 
-.langue-de-feu-link {
+.websites-link-container {
   display: flex;
   position: absolute;
   padding: 10px;
@@ -324,12 +306,12 @@ body {
 a {
   text-decoration: underline;
   color: #03231a;
-  transition: text-decoration 4s, color 4s;
+  transition: text-decoration 4s, color 250ms;
 }
 
 a:hover {
   text-decoration: none;
-  color: #025a3b;
+  color: #FF3FA5FF;
 }
 
 @media screen and (min-width: 768px) and (max-width: 1023px) {
