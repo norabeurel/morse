@@ -58,7 +58,9 @@ $morse->execute();
           </div>
           <div class="response-text">
             <?php foreach ($morse->viewTransformWords() as $value) : ?>
-              <span class="margin-words"><?php echo $value ; ?></span>
+              <span class="margin-words">
+                <?php foreach (mb_str_split($value, 1, "UTF-8") as $letter) : ?><span class="char"><?php echo $letter ?></span><?php endforeach; ?>
+              </span>
             <?php endforeach; ?>
           </div>
           <button type="button" class="copy-button">
@@ -67,6 +69,10 @@ $morse->execute();
               <path d="M10.252 20H17.572C19.1891 20 20.5 18.689 20.5 17.072V9.75195" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </button>
+          <div class="sound-container">
+            <button type="button" class="play">play</button>
+            <button type="button" class="pause">pause</button>
+          </div>
           <span class="copy-success">Copié</span>
           <span class="copy-fail">Erreur de copie</span>
         </div>

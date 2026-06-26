@@ -207,10 +207,35 @@ body {
 }
 
 .response-text {
-  margin: 10px -10px 0;
-  font-size: 15px;
+  margin: 10px -10px 10px;
+  font-size: 20px;
   max-width: 1040px;
-  line-height: 22px;
+  line-height: 28px;
+}
+
+.response-text .char {
+  background-color: #FFFFFF;
+  color: #000000;
+}
+
+.response-text .char.show {
+  background-color: rgb(255 63 165 / 0.42);
+  color: #FFFFFF;
+}
+
+.play,
+.pause {
+  background-color: rgb(255 61 163 / 0.46);
+  border: solid 2px rgb(161 10 90 / 0.8);
+  border-radius: 5px;
+  cursor: pointer;
+  transition-property: background-color;
+  transition-duration: 0.5s;
+}
+
+.play:hover,
+.pause:hover {
+  background-color: rgb(255 187 221 / 0.89);
 }
 
 .footer {

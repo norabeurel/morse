@@ -201,6 +201,7 @@ class Word
     {
       $wordTransform .= $this->morsealphabet[$letter] . $spaceletter;
     }
+
     return $wordTransform;
   }
 }
