@@ -87,7 +87,7 @@ $morse->execute();
     <ul class="websites-link-container">
       <li><a class="langue-de-feu-link" href="https://louchebem.bunchizz.com/" target="_blank">Langue de feu</a></li>
       <li><a class="louchebem-link" href="https://louchebem.bunchizz.com/" target="_blank">Louchebem</a></li>
-    <ul/>
+    </ul>
   </footer>
 </body>
 </html>
