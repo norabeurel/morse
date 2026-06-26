@@ -181,8 +181,8 @@ body {
 .response-container {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  align-content: center;
+  align-items: flex-start;
+  align-content: flex-start;
   justify-content: center;
   flex: 1;
   margin: 20px 0;
@@ -195,8 +195,7 @@ body {
 .response{
   display: flex;
   flex-direction: column;
-  margin-right: auto;
-  margin-bottom: auto;
+  width: 100%;
 }
 .response-title-container {
   margin-bottom: 10px;
@@ -208,7 +207,7 @@ body {
 }
 
 .response-text {
-  margin-top: 10px;
+  margin: 10px -10px 0;
   font-size: 15px;
   max-width: 1040px;
   line-height: 22px;
@@ -252,6 +251,7 @@ body {
   display: flex;
   position: absolute;
   padding: 10px;
+  gap: 10px;
   left: 0;
 }
 
@@ -312,6 +312,10 @@ a {
 a:hover {
   text-decoration: none;
   color: #FF3FA5FF;
+}
+
+.margin-words {
+  margin: 0 10px;
 }
 
 @media screen and (min-width: 768px) and (max-width: 1023px) {

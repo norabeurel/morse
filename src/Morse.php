@@ -45,11 +45,14 @@ class Morse
       if(count($this->errors) <= 0)
       {
         $wordsSends = $this->request->getValueByFieldname("word");
-        preg_match_all("/[\p{L}'']+/u", $wordsSends, $words);
-        dump($words);
-        foreach ($words[0] as $word)
+        $words = explode(" ", $wordsSends);
+
+        foreach ($words as $word)
         {
-          $this->addWord($word);
+          if ($word !== "") {
+            $this->addWord($word);
+          }
+
         }
       }
     }
@@ -76,23 +79,18 @@ class Morse
   }
 
   /**
-   * @return string
+   * @return array
    */
-  public function viewTransformWords(): string
+  public function viewTransformWords(): array
   {
-    $wordsSearch = array();
-    $wordsReplace = array();
+    $wordsTransforms = array();
+
     /** @var Word $word */
     foreach($this->getWords() as $word)
     {
-      $wordsSearch[] = "/(?<![A-Za-z'])" . preg_quote($word->getWord(), '/') . "(?![A-Za-z'])/";
-      $wordsReplace[] = $word->getWordTransform();
+      $wordsTransforms[] = $word->getWordTransform();
     }
-    if($this->request->getValueByFieldname("word") && count($this->errors) <= 0)
-    {
-      return preg_replace($wordsSearch, $wordsReplace, $this->request->getValueByFieldname("word"));
-    }
-    return "";
+    return $wordsTransforms;
   }
 
   /**
